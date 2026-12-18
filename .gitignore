@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.env
+.venv/
+venv/
+.pytest_cache/
+# never commit data
+*.parquet
+*.csv
+*.csv.zip
+*.json.gz

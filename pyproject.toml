@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "india-stockmarket-nse-sensex-future-options-datalake"
+version = "0.1.0"
+description = "Download NIFTY / SENSEX 1-minute spot, futures and options data from Zerodha, Dhan and Upstox into a parquet data lake, and read it back."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "pyarrow>=14", "numpy", "scipy", "requests"]
+
+[project.optional-dependencies]
+zerodha = ["kiteconnect>=5"]
+test = ["pytest"]
+
+[project.scripts]
+nsefo-lake = "nsefo_lake.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["nsefo_lake*"]
