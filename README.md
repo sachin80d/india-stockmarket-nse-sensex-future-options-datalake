@@ -1,6 +1,6 @@
-# india-stockmarket-nse-sensex-future-options-datalake
+# india-stockmarket-nse-historic-sensex-future-options-datalake
 
-Build and read a **1-minute NIFTY and SENSEX data lake** (Python package `nsefo_lake`, command `nsefo-lake`): spot indices, India VIX, front and
+Build and read a **1-minute HISTORIC NIFTY and SENSEX data lake** (Python package `nsefo_lake`, command `nsefo-lake`): spot indices, India VIX, front and
 next month futures, and option chains. The downloaders cover Zerodha, Dhan, Upstox and NSE's
 public end-of-day files. Data is stored as one parquet file per day (layout in
 [SCHEMA.md](SCHEMA.md)), and small readers give it back as pandas frames in IST.
